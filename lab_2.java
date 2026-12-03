@@ -123,7 +123,7 @@ public class lab_2 {
                 case 1:
                     System.out.println("Enter array elements:");
                     for (int i = 0; i < n; i++) {
-                        arr[i] = input.nextInt();
+                        arr1[i] = input.nextInt();
                     }
                     break;
 
